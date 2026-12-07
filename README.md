@@ -191,3 +191,13 @@ Sunucu yeniden başlatıldığında görev verileri sıfırlanır.
 
 Bu proje, Node.js ile Backend Programlama eğitimi
 kapsamında bitirme projesi olarak geliştirilmiştir.
+## Projeyi İndirme
+
+Projeyi GitHub üzerinden bilgisayarınıza indirmek için:
+
+```bash
+git clone https://github.com/btolingblouord/taskflow.git
+cd taskflow
+```
+
+Alternatif olarak GitHub sayfasındaki Code > Download ZIP seçeneğini kullanabilirsiniz.
